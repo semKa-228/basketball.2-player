@@ -1,0 +1,28 @@
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2D Баскетбол на двоих</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="scoreboard">
+      <div class="player-score p1">Синий: <span id="score1">0</span></div>
+      <div class="timer" id="timer">01:30</div>
+      <div class="player-score p2">Красный: <span id="score2">0</span></div>
+    </div>
+
+    <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+    <div class="controls-info">
+      <div><strong>Игрок 1 (Синий):</strong> A / D — бег, W — прыжок, S — бросок/отбор</div>
+      <div><strong>Игрок 2 (Красный):</strong> ← / → — бег, ↑ — прыжок, ↓ — бросок/отбор</div>
+    </div>
+
+    <button id="restartBtn" class="hidden">Играть снова</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
